@@ -366,16 +366,16 @@ SQL, Excel, Python and a visualisation tool form the core toolkit for US Data An
 
 ## How to Download and Use Project
 
-3. **Download the dataset** (`data_jobs.csv`) and save it in the project folder.
-4. **Update the file path** in the notebook:
+1. **Download the dataset** From This Link [Click here to view the dataset](https://drive.google.com/drive/folders/1rOj_Vn1Ifa8Zi9WZ8fvIdBb3vuMFaGs_?usp=sharing).
+2. **Update the file path** in the notebook:
    ```python
    DATA_PATH = 'data_jobs.csv'
    ```
-5. **Launch Jupyter and open the notebook**
+3. **Launch Jupyter and open the notebook**
    ```bash
    us-data-job-market-analysis.ipynb
    ```
-6. **Run all cells** from top to bottom (Kernel > Restart & Run All).
+4. **Run all cells** from top to bottom (Kernel > Restart & Run All).
 
 ## 👋 About Me
 
